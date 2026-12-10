@@ -7,7 +7,7 @@ import { CheckCircle, BookOpen, ArrowLeft, Loader2, PlayCircle, Clock, Lock } fr
 import { useAuth } from "@/contexts/AuthContext";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
-import { formatPrice } from "@/lib/mock-data";
+import { formatPrice } from "@/lib/course";
 import { toast } from "sonner";
 
 declare global {

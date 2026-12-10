@@ -7,7 +7,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { supabase } from "@/integrations/supabase/client";
-import { formatRevenue } from "@/lib/mock-data";
+import { formatRevenue } from "@/lib/course";
 import { ArrowLeft, Search, Loader2, Download, IndianRupee, Ban } from "lucide-react";
 
 interface RevenueItem {

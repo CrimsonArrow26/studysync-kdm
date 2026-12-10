@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { supabase } from "@/integrations/supabase/client";
-import { formatRevenue } from "@/lib/mock-data";
+import { formatRevenue } from "@/lib/course";
 import { ArrowLeft, Search, Loader2, Download, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 

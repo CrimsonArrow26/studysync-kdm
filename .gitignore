@@ -38,7 +38,9 @@ supabase/migrations/*.sql
 
 # Documentation
 *.md
-!README.md
 
 # Local Netlify folder
 .netlify
+
+# Local Supabase CLI cache
+supabase/.temp/

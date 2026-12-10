@@ -11,7 +11,7 @@ import { Label } from "@/components/ui/label";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { supabase } from "@/integrations/supabase/client";
-import { formatPrice } from "@/lib/mock-data";
+import { formatPrice } from "@/lib/course";
 import { Plus, Pencil, Trash2, ArrowLeft, ImagePlus } from "lucide-react";
 import { toast } from "sonner";
 import { ChevronDown, ExternalLink, Play, Video } from "lucide-react";

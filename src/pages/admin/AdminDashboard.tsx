@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { BookOpen, Users, BarChart3, IndianRupee, Ban } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
-import { formatPrice, formatRevenue } from "@/lib/mock-data";
+import { formatPrice, formatRevenue } from "@/lib/course";
 
 const AdminDashboard = () => {
   const { data: coursesCount } = useQuery({
